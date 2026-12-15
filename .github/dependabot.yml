@@ -12,7 +12,7 @@ updates:
     directory: /
     schedule:
       interval: weekly
-    open-pull-requests-limit: 5
+    open-pull-requests-limit: 0  # paused to save Actions minutes; restore to 5 to re-enable
     groups:
       dev-tooling:
         patterns: ["*"]
@@ -22,7 +22,7 @@ updates:
     directory: /app
     schedule:
       interval: weekly
-    open-pull-requests-limit: 5
+    open-pull-requests-limit: 0  # paused to save Actions minutes; restore to 5 to re-enable
     groups:
       app-deps:
         patterns: ["*"]
@@ -46,3 +46,4 @@ updates:
     directory: /
     schedule:
       interval: weekly
+    open-pull-requests-limit: 0  # paused to save Actions minutes; delete this line to re-enable
